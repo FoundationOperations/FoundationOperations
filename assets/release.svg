@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 168" role="img" aria-labelledby="title">
+  <title id="title">Example release workflow from proposed change to live verification</title>
+  <rect width="960" height="168" rx="16" fill="#050810"/>
+  <g fill="none" stroke="#62efd0" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M250 84h74m-11-11 11 11-11 11M590 84h74m-11-11 11 11-11 11"/>
+  </g>
+  <g fill="#62efd0" font-size="22" font-family="monospace" letter-spacing="2">
+    <text x="32" y="45">01 / AGENT</text>
+    <text x="360" y="45">02 / APPROVER</text>
+    <text x="700" y="45">03 / OPERATOR</text>
+  </g>
+  <g fill="#faf8f2" font-size="31" font-weight="bold" font-family="Arial, sans-serif">
+    <text x="32" y="93">Propose<tspan x="32" dy="38">a patch</tspan></text>
+    <text x="360" y="93">Review and<tspan x="360" dy="38">authorize</tspan></text>
+    <text x="700" y="93">Verify the<tspan x="700" dy="38">live release</tspan></text>
+  </g>
+</svg>

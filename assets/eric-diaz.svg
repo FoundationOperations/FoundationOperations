@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 228" role="img" aria-labelledby="title">
+  <title id="title">Eric Diaz · Foundation Operations · Tampa Bay, Florida</title>
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="12" cy="12" r="1.4" fill="#34485b"/>
+    </pattern>
+    <linearGradient id="trace">
+      <stop stop-color="#243453"/>
+      <stop offset="1" stop-color="#62efd0"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="228" rx="18" fill="#050810"/>
+  <rect x="480" width="480" height="228" rx="18" fill="url(#grid)"/>
+  <g fill="none" stroke-linejoin="round" stroke-width="3">
+    <path stroke="url(#trace)" d="M516 84h96l48 48h120l72-72h60M564 180h72l48-48M708 132l72 72h48M684 132l96-96h48"/>
+    <path stroke="#62efd0" d="M708 132h72l72-72h60"/>
+    <g fill="#050810" stroke="#62efd0">
+      <circle cx="612" cy="84" r="6"/><circle cx="636" cy="180" r="6"/>
+      <circle cx="828" cy="36" r="6"/><circle cx="828" cy="204" r="6"/>
+      <circle cx="912" cy="60" r="6"/><circle cx="780" cy="132" r="15"/>
+    </g>
+    <circle cx="780" cy="132" r="6" fill="#62efd0"/>
+  </g>
+  <g font-family="monospace" font-size="23">
+    <text x="44" y="55" fill="#62efd0" letter-spacing="3">FOUNDATION OPERATIONS</text>
+    <text x="40" y="142" fill="#faf8f2" font-family="Arial, sans-serif" font-size="86" font-weight="700" letter-spacing="-3">Eric Diaz</text>
+    <text x="44" y="190" fill="#c1cddd">Tampa Bay, Florida</text>
+  </g>
+</svg>

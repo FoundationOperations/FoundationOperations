@@ -1,61 +1,34 @@
-# Eric Diaz — Foundation Operations
+![Eric Diaz, Foundation Operations · Tampa Bay, Florida](assets/eric-diaz.svg)
 
-I'm Eric Diaz, the developer and operations engineer behind
-[Foundation Operations](https://foundationoperations.com). I build and run
-business software that connects service workflows, communications, and internal
-tools. I use AI extensively for development and operations, and remain
-responsible for the architecture, review, testing, and production results.
+# I build the systems that run businesses.
 
-## What I build
+I'm Eric Diaz, the engineer behind [Foundation Operations](https://foundationoperations.com/).
+I design software for the people who run day-to-day operations, then stay involved
+through deployment and support. One question guides the design.
+**When something stalls, can the person handling it see why and know what to do next?**
 
-- Business workflow systems that connect the work from intake through delivery
-- Operations control surfaces that make system state and the next action clear
-- Carefully bounded integrations for communications, payments, reporting, and
-  internal tools
-- Automation that keeps consequential actions reviewable and recoverable
+## Systems I've worked on
 
-## Selected work
+- **[Vital Records Online](https://github.com/FoundationOperations/vro-ops-case-study)** · I led product, engineering and operations for an internal platform. See how an operator can inspect a service while the service itself decides who can change it.
+- **[FieldOps](https://github.com/FoundationOperations/fieldops-case-study)** · Follow a service job from intake through warranty follow-up. See which facts belong in the work order and which stay with the payment or accounting provider.
 
-- [FieldOps engineering case study](https://github.com/FoundationOperations/fieldops-case-study)
-  — a documentation-first look at a service-operations platform, its boundaries,
-  tradeoffs, and lessons
-- [Vital Records Online operations case study](https://github.com/FoundationOperations/vro-ops-case-study)
-  — control-plane architecture, independent authorization, design governance,
-  and release verification
-- [Accountable AI-assisted delivery](https://github.com/FoundationOperations/ai-workflow-case-study)
-  — a synthetic, executable requirement-to-verification trace with explicit
-  approval and failure-containment boundaries
+Both case studies use fictional records to explain design decisions from private systems.
 
-## Public tools
+## Where AI fits
 
-- [mac-maintenance](https://github.com/FoundationOperations/mac-maintenance)
-  — a layered, inspectable maintenance runner for macOS with dry-run and bounded
-  apply behavior
-- [mail-triage-kit](https://github.com/FoundationOperations/mail-triage-kit)
-  — a fixture-first mail-triage toolkit with deterministic rules, replay
-  protection, and optional read-only IMAP and AI adapters
+I'm working on how agents hand off tasks and how people verify the result. For a software release, I'd want a reviewer to see exactly what changed and an operator to check what actually reached users.
 
-## How I work with AI
+![Example release workflow. An agent proposes a patch. A person reviews and authorizes it. The operator checks the deployed revision and live behavior.](assets/release.svg)
 
-AI tools help with research, implementation, testing, and operations. Access is
-scoped to the task, consequential actions retain human approval gates, and the
-result is verified against source, tests, deployment state, and live behavior.
+- [Agent Orchestration Lab](https://github.com/FoundationOperations/agent-orchestration-lab) · Replay an agent handoff offline and check whether the next step is allowed.
+- [AI-assisted delivery](https://github.com/FoundationOperations/ai-workflow-case-study) · Walk through a simulated release and see how a mismatch can stop it.
+- [Hermes Agent contribution](https://github.com/NousResearch/hermes-agent/pull/171085) · I submitted a fix for Slack skill commands in channels and threads. The pull request tracks upstream review.
 
-Current controls do not describe every historical change. The public case
-studies separate synthetic evidence from private production claims and state
-their limitations directly.
+## Try the tools
 
-## Primary stack
+- [Mail Triage Kit](https://github.com/FoundationOperations/mail-triage-kit) · Run a sorting plan against fictional messages without connecting an inbox.
+- [Mac Maintenance](https://github.com/FoundationOperations/mac-maintenance) · Preview developer tool updates on macOS before choosing which packages to change.
 
-Python, JavaScript and TypeScript, React and Next.js, Node.js, PostgreSQL, and
-GitHub Actions, with deployment choices shaped by the operating and security
-requirements of each system.
+I work mainly with Python, TypeScript, React, Node.js and PostgreSQL. [How I build](https://foundationoperations.com/dev) covers the choices behind that stack.
 
-## Website and contact
-
-- [Foundation Operations portfolio](https://foundationoperations.com)
-- [hello@foundationoperations.com](mailto:hello@foundationoperations.com)
-
-The linked repositories are intentionally public editions and case studies.
-Private production source, customer data, credentials, infrastructure details,
-licensed interface material, and proprietary procedures remain private.
+[About me](https://foundationoperations.com/#about) · [Systems portfolio](https://foundationoperations.com/services) · [hello@foundationoperations.com](mailto:hello@foundationoperations.com)
