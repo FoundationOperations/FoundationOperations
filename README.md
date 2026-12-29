@@ -20,6 +20,7 @@ I'm working on how agents hand off tasks and how people verify the result. For a
 
 ![Example release workflow. An agent proposes a patch. A person reviews and authorizes it. The operator checks the deployed revision and live behavior.](assets/release.svg)
 
+- [Agent Orchestration Lab](https://github.com/FoundationOperations/agent-orchestration-lab) · Replay an agent handoff offline and check whether the next step is allowed.
 - [AI-assisted delivery](https://github.com/FoundationOperations/ai-workflow-case-study) · Walk through a simulated release and see how a mismatch can stop it.
 - [Hermes Agent contribution](https://github.com/NousResearch/hermes-agent/pull/171085) · I submitted a fix for Slack skill commands in channels and threads. The pull request tracks upstream review.
 
